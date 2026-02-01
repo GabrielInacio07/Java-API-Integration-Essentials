@@ -1,0 +1,1 @@
+Catalogo{titulo='Sinners', ano=2025, diretor='Ryan Coogler'}
